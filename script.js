@@ -2,8 +2,8 @@
    LOGIN SYSTEM
 ============================== */
 
-const CORRECT_USER_ID = "shritya";
-const CORRECT_PASSWORD = "shritya03121207";
+const CORRECT_USER_ID = "143";
+const CORRECT_PASSWORD = "143";
 
 const loginScreen = document.getElementById("loginScreen");
 const userIdInput = document.getElementById("userId");
